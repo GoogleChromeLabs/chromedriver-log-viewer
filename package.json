@@ -44,7 +44,7 @@
     "prettier": "^3.8.1",
     "puppeteer": "^24.37.1",
     "typescript": "~5.9.3",
-    "typescript-eslint": "^8.46.4",
+    "typescript-eslint": "^8.75.0",
     "vite": "^7.2.4",
     "vitest": "^4.0.18"
   },
